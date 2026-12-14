@@ -1,5 +1,5 @@
 # CheckNumber Airbnb Number Checker API
-> Official integration context generated from the checked API expansion manifest.
+The CheckNumber Airbnb Number Checker API processes uploaded files asynchronously. Use the tables below to compare upload limits, billing minimums and exported columns.
 
 ## Canonical resources
 - [airbnb](https://docs.checknumber.ai/airbnb-checker)

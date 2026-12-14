@@ -1,6 +1,6 @@
 # Airbnb Number Checker API — official examples | CheckNumber
 
-This repository documents the CheckNumber Airbnb Number Checker API integration contract using facts from the expansion manifest.
+The CheckNumber Airbnb Number Checker API processes uploaded files asynchronously. Use the tables below to compare upload limits, billing minimums and exported columns.
 
 - Product page: https://checknumber.ai/products/airbnb
 - API base URL: `https://api.checknumber.ai`
